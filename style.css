@@ -540,3 +540,10 @@ body {
   object-fit: contain;
   transform: translateY(-8px);
 }
+
+.nav-links a.active {
+  color: var(--rust-brown);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

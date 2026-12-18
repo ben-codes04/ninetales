@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TCG Vault | NineTales.</title>
+  <link rel="icon" type="image/png" href="ninetales.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-serif">Nine</span>
+      <img src="ninetales.png" alt="NineTales Fox Logo" class="nav-fox-img" />
+      <span class="brand-script">Tales.</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="tcg.html" class="active">TCG Vault</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section-block tcg-surface">
+      <div class="section-header">
+        <span class="eyebrow">NineTales TCG &bull; @ninetales.tcg_</span>
+        <p>Personal rare pulls, Riftbound box breaks, and cards open for sale or trade.</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter TCG Cards">
+        <button class="filter-btn active" data-filter="all">All Cards</button>
+        <button class="filter-btn" data-filter="for-sale">For Sale / Trade</button>
+        <button class="filter-btn" data-filter="grail">Personal Vault (Rare)</button>
+      </div>
+
+      <div class="tcg-grid">
+        <article class="tcg-card" data-status="for-sale">
+          <div class="tcg-slab">
+            <span class="rarity-pill sale">For Sale</span>
+            <div class="slab-art">Riftbound<br><small>Box / Singles</small></div>
+          </div>
+          <div class="tcg-info">
+            <span class="set-name">Riftbound TCG</span>
+            <h3>Booster Pack / Pull Listing</h3>
+            <p>DM @ninetales.tcg_ for pricing &amp; availability.</p>
+            <button class="btn-small inspect-btn" data-title="Riftbound Pull Listing" data-status="For Sale / Trade" data-note="Available for purchase or trade. Send a DM on Instagram to claim.">
+              View Details
+            </button>
+          </div>
+        </article>
+
+        <article class="tcg-card" data-status="grail">
+          <div class="tcg-slab">
+            <span class="rarity-pill rare">Ultra Rare &bull; NFS</span>
+            <div class="slab-art">Personal Hit<br><small>Pack of the Day Pull</small></div>
+          </div>
+          <div class="tcg-info">
+            <span class="set-name">Collector Binder</span>
+            <h3>Featured Chase Pull</h3>
+            <p>Pulled live on reel — kept in personal display binder.</p>
+            <button class="btn-small inspect-btn" data-title="Featured Chase Pull" data-status="Personal Vault (Not For Sale)" data-note="Part of the personal collection showcase from daily pack openings.">
+              View Details
+            </button>
+          </div>
+        </article>
+
+        <article class="tcg-card" data-status="for-sale">
+          <div class="tcg-slab">
+            <span class="rarity-pill sale">For Sale</span>
+            <div class="slab-art">Rare Single<br><small>Sleeved &amp; Mint</small></div>
+          </div>
+          <div class="tcg-info">
+            <span class="set-name">Singles Vault</span>
+            <h3>Holo / Alt-Art Single</h3>
+            <p>Freshly pulled and sleeved immediately.</p>
+            <button class="btn-small inspect-btn" data-title="Holo / Alt-Art Single" data-status="For Sale" data-note="Mint condition, sleeved straight from pack. DM @ninetales.tcg_ to inquire.">
+              View Details
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <h3>NineTales.</h3>
+      <p>Created by <strong>@kitsunee.__</strong> &bull; Worldwide shipping available on statement pieces.</p>
+      <div class="footer-links">
+        <a href="https://instagram.com/ninetales.id_" target="_blank" rel="noopener">@ninetales.id_</a>
+        <a href="https://instagram.com/ninetales.tcg_" target="_blank" rel="noopener">@ninetales.tcg_</a>
+        <a href="https://instagram.com/kitsunee.__" target="_blank" rel="noopener">@kitsunee.__</a>
+        <a href="https://s.shopee.co.id/gLKNYmF2C" target="_blank" rel="noopener">Shopee</a>
+      </div>
+      <p class="copyright">&copy; <span id="year"></span> NineTales. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="card-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button id="close-modal" class="close-btn" aria-label="Close modal">&times;</button>
+      <span id="modal-status" class="eyebrow">Status</span>
+      <h3 id="modal-title">Card Name</h3>
+      <p id="modal-note">Card description goes here.</p>
+      <a href="https://instagram.com/ninetales.tcg_" target="_blank" rel="noopener" class="btn-rust">
+        DM @ninetales.tcg_
+      </a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
